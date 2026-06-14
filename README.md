@@ -6,3 +6,4 @@ Folders:
 - toolgun
 - entkebab
 - waittable
+- old_config
